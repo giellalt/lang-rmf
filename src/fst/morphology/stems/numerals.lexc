@@ -10,8 +10,11 @@ Numbers ;
 
 LEXICON Arabic
 !! **LEXICON @LEXNAME@**  shall be common files
-<0-9> Arabic ;
-+Num: # ; ! to be fixed
+< "0"|"1"|"2"|"3"|"4"|"5"|"6"|"7"|"0"|"9"> Arabic ;
+Numtag ;
+
+LEXICON Numtag
++Num: # ; 
 
 LEXICON Numbers
 !! **LEXICON @LEXNAME@** preparing for composing

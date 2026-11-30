@@ -69,6 +69,20 @@ LEXICON DZII
 +N+Msc+Pl+Gen:%>engo # ;
 +N+Msc+Pl+Gen:%>en GENCASES ;
 
++N+Msc+Sg+Obl:ija # ;
++N+Msc+Sg+Dat:ija%>ke # ;
++N+Msc+Sg+Abl:ija%>ta # ;
++N+Msc+Sg+Ins:ija%>ha # ;
++N+Msc+Sg+Gen:ija%>ko # ;
++N+Msc+Sg+Gen:ija GENCASES ;
+
++N+Msc+Pl+Nom:ij # ; !  no i shortening
++N+Msc+Pl+Obl:ijne # ; ! džeenen
++N+Msc+Pl:ij%>en OBLCASES_PL ;
++N+Msc+Pl+Gen:ij%>engo # ;
++N+Msc+Pl+Gen:ij%>en GENCASES ;
+
+
 
 LEXICON IBA
 !! **LEXICON @LEXNAME@** 

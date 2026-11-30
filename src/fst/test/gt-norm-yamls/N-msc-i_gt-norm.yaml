@@ -15,7 +15,7 @@ Tests:
     džii+N+Msc+Sg+Abl: [džijata, džesta]
     džii+N+Msc+Sg+Ins: [džijaha, džessa]
     džii+N+Msc+Sg+Gen: [džijako, džesko]
-    džii+N+Msc+Sg+Gen+Kiiro: [džijakiiro, džijakiiri, džijakiire, džeskiiro, džeskiiri, džeskiire]]
+    džii+N+Msc+Sg+Gen+Kiiro: [džijakiiro, džijakiiri, džijakiire, džeskiiro, džeskiiri, džeskiire]
     džii+N+Msc+Pl+Nom: [džij, džiija]
     džii+N+Msc+Pl+Obl: [džijne, džen]
     džii+N+Msc+Pl+Dat: [džijenge, dženge]
@@ -52,12 +52,12 @@ Tests:
 #    džii+N+Msc+Sg+Abl: džijata
 #    džii+N+Msc+Sg+Ins: džijaha
 #    džii+N+Msc+Sg+Gen: džijako
-#    džii+N+Msc+Sg+Gen+Kiiro: [džijakiiro
+#    džii+N+Msc+Sg+Gen+Kiiro: džijakiiro
 #    džii+N+Msc+Pl+Nom: džij
 #    džii+N+Msc+Pl+Obl: džijne
 #    džii+N+Msc+Pl+Dat: džijenge
 #    džii+N+Msc+Pl+Abl: džijenna
 #    džii+N+Msc+Pl+Ins: džijensa
 #    džii+N+Msc+Pl+Gen: džijengo
-#    džii+N+Msc+Pl+Gen+Kiiro: [džijengiiro
+#    džii+N+Msc+Pl+Gen+Kiiro: džijengiiro
 
